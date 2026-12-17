@@ -13,8 +13,6 @@ Crowdin 翻译项目：[![Crowdin](https://badges.crowdin.net/livecontainer/loca
 
 > **Jonny 维护说明**：本仓为 [Jonny-Zhou](https://github.com/Jonny-Zhou) 维护的 zContainer fork。中文说明由 Jonny-Zhou 整理翻译；项目原作者与上游归属见文末 Credits，许可证文件与版权声明保持原样。`main` 分支为 LiveContainer 上游线，zContainer 项目主线在 `zcontainer` 分支。
 > - 合并源（Jonny's Apps）：`https://raw.githubusercontent.com/Jonny-Zhou/Source/release/apps.json`
-> - zContainer 封存构建（2.0.0.50）：https://github.com/Jonny-Zhou/Archive/releases/tag/archive-zc-2.0.0.50
-> - LC 封存构建（3.8.15.33）：https://github.com/Jonny-Zhou/Archive/releases/tag/archive-lc-3.8.15.33
 
 # LiveContainer
 
