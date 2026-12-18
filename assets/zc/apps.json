@@ -1,0 +1,57 @@
+{
+  "name": "zContainer（Jonny）",
+  "identifier": "com.jonnylabs.zcontainer.source",
+  "website": "https://github.com/Jonny-Zhou/zContainer",
+  "subtitle": "zContainer 自用构建源",
+  "description": "Jonny 的 zContainer 构建源。zContainer 是基于 LiveContainer 的容器应用，带桌面式主屏、文件夹、多任务窗口等功能。",
+  "tintColor": "#CE55A2",
+  "iconURL": "https://raw.githubusercontent.com/Jonny-Zhou/zContainer/zcontainer/Resources/Assets.xcassets/ZCAppIcon.appiconset/AppIcon1024.png",
+  "headerURL": "https://raw.githubusercontent.com/Jonny-Zhou/zContainer/main/screenshots/header.png",
+  "apps": [
+    {
+      "beta": false,
+      "name": "zContainer（Jonny）",
+      "bundleIdentifier": "app.reiko.zcontainer",
+      "developerName": "Jonny",
+      "subtitle": "桌面式容器应用",
+      "version": "2.0.0.8",
+      "versionDate": "2026-12-18T12:29:34Z",
+      "versionDescription": "更新时间：2026-12-18 20:29\n\n修复：\n- 悬浮按钮在桌面与设置页拖动哆嗦、乱跑：改用与客体一致的绝对定位拖动，松手按速度吸附贴边；设置页跟随悬浮按钮开关\n- 桌面图标圆角外有方形深色底：图标源头遮罩，圆角外不再露底\n- 互动壁纸背景不显示：粒子颜色归位，背景层正常渲染；只使用主屏幕部分，锁屏与休眠部分不再混入\n- 互动壁纸同名重复：按包内容识别，重复导入不再出现两行\n\n更新：\n- 模块列表排版：名称单行显示，齿轮与开关不再拥挤；模块设置页分组卡片化，手动检查更新直达更新弹窗\n- 壁纸页：互动壁纸改小网格预览，点按切换、长按删除；「恢复默认壁纸」移到调暗开关下方\n- 从应用返回桌面壁纸不再黑一帧\n\n优化：\n- 悬浮按钮拖动手感与客体一致：可拖过 Dock 区，松手再吸附",
+      "downloadURL": "https://github.com/Jonny-Zhou/zContainer/releases/download/zc/zContainer.ipa",
+      "localizedDescription": "更新时间：2026-12-18 20:29\n\n修复：\n- 悬浮按钮在桌面与设置页拖动哆嗦、乱跑：改用与客体一致的绝对定位拖动，松手按速度吸附贴边；设置页跟随悬浮按钮开关\n- 桌面图标圆角外有方形深色底：图标源头遮罩，圆角外不再露底\n- 互动壁纸背景不显示：粒子颜色归位，背景层正常渲染；只使用主屏幕部分，锁屏与休眠部分不再混入\n- 互动壁纸同名重复：按包内容识别，重复导入不再出现两行\n\n更新：\n- 模块列表排版：名称单行显示，齿轮与开关不再拥挤；模块设置页分组卡片化，手动检查更新直达更新弹窗\n- 壁纸页：互动壁纸改小网格预览，点按切换、长按删除；「恢复默认壁纸」移到调暗开关下方\n- 从应用返回桌面壁纸不再黑一帧\n\n优化：\n- 悬浮按钮拖动手感与客体一致：可拖过 Dock 区，松手再吸附",
+      "iconURL": "https://raw.githubusercontent.com/Jonny-Zhou/zContainer/zcontainer/Resources/Assets.xcassets/ZCAppIcon.appiconset/AppIcon1024.png",
+      "tintColor": "#CE55A2",
+      "category": "utilities",
+      "size": 11134281,
+      "screenshotURLs": [
+        "https://raw.githubusercontent.com/Jonny-Zhou/zContainer/main/screenshots/1.png"
+      ],
+      "versions": [
+        {
+          "version": "2.0.0.8",
+          "date": "2026-12-18T12:29:34Z",
+          "localizedDescription": "更新时间：2026-12-18 20:29\n\n修复：\n- 悬浮按钮在桌面与设置页拖动哆嗦、乱跑：改用与客体一致的绝对定位拖动，松手按速度吸附贴边；设置页跟随悬浮按钮开关\n- 桌面图标圆角外有方形深色底：图标源头遮罩，圆角外不再露底\n- 互动壁纸背景不显示：粒子颜色归位，背景层正常渲染；只使用主屏幕部分，锁屏与休眠部分不再混入\n- 互动壁纸同名重复：按包内容识别，重复导入不再出现两行\n\n更新：\n- 模块列表排版：名称单行显示，齿轮与开关不再拥挤；模块设置页分组卡片化，手动检查更新直达更新弹窗\n- 壁纸页：互动壁纸改小网格预览，点按切换、长按删除；「恢复默认壁纸」移到调暗开关下方\n- 从应用返回桌面壁纸不再黑一帧\n\n优化：\n- 悬浮按钮拖动手感与客体一致：可拖过 Dock 区，松手再吸附",
+          "downloadURL": "https://github.com/Jonny-Zhou/zContainer/releases/download/zc/zContainer.ipa",
+          "size": 11134281,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "releaseChannels": [
+        {
+          "track": "stable",
+          "releases": [
+            {
+              "version": "2.0.0.8",
+              "date": "2026-12-18T12:29:34Z",
+              "localizedDescription": "更新时间：2026-12-18 20:29\n\n修复：\n- 悬浮按钮在桌面与设置页拖动哆嗦、乱跑：改用与客体一致的绝对定位拖动，松手按速度吸附贴边；设置页跟随悬浮按钮开关\n- 桌面图标圆角外有方形深色底：图标源头遮罩，圆角外不再露底\n- 互动壁纸背景不显示：粒子颜色归位，背景层正常渲染；只使用主屏幕部分，锁屏与休眠部分不再混入\n- 互动壁纸同名重复：按包内容识别，重复导入不再出现两行\n\n更新：\n- 模块列表排版：名称单行显示，齿轮与开关不再拥挤；模块设置页分组卡片化，手动检查更新直达更新弹窗\n- 壁纸页：互动壁纸改小网格预览，点按切换、长按删除；「恢复默认壁纸」移到调暗开关下方\n- 从应用返回桌面壁纸不再黑一帧\n\n优化：\n- 悬浮按钮拖动手感与客体一致：可拖过 Dock 区，松手再吸附",
+              "downloadURL": "https://github.com/Jonny-Zhou/zContainer/releases/download/zc/zContainer.ipa",
+              "size": 11134281,
+              "minOSVersion": "17.0"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "news": []
+}

@@ -1,0 +1,57 @@
+{
+  "name": "zContainer+SideStore（Jonny）",
+  "identifier": "com.jonnylabs.zcontainer-ss.source",
+  "website": "https://github.com/Jonny-Zhou/zContainer",
+  "subtitle": "zContainer+SideStore 自用构建源",
+  "description": "Jonny 的 zContainer+SideStore 二合一构建源。zContainer 是基于 LiveContainer 的容器应用，带桌面式主屏、文件夹、多任务窗口等功能，并内置 SideStore 负责签名与刷新。",
+  "tintColor": "#CE55A2",
+  "iconURL": "https://raw.githubusercontent.com/Jonny-Zhou/zContainer/zcontainer/Resources/Assets.xcassets/ZCAppIcon.appiconset/AppIcon1024.png",
+  "headerURL": "https://raw.githubusercontent.com/Jonny-Zhou/zContainer/main/screenshots/header.png",
+  "apps": [
+    {
+      "beta": false,
+      "name": "zContainer+SideStore（Jonny）",
+      "bundleIdentifier": "app.reiko.zcontainer",
+      "developerName": "Jonny",
+      "subtitle": "内置 SideStore 的桌面式容器应用",
+      "version": "2.0.0.8",
+      "versionDate": "2026-12-18T12:29:34Z",
+      "versionDescription": "更新时间：2026-12-18 20:29\n\n修复：\n- 悬浮按钮在桌面与设置页拖动哆嗦、乱跑：改用与客体一致的绝对定位拖动，松手按速度吸附贴边；设置页跟随悬浮按钮开关\n- 打开、关闭 SideStore 或返回桌面时闪现系统桌面：转场遮罩与客体启动遮罩补齐\n- 桌面图标圆角外有方形深色底：图标源头遮罩，圆角外不再露底\n- SideStore 设置「显示」段隐藏后留空框：恢复更换应用图标，并补齐图标包，桌面图标跟随选择\n- 我的应用里部分应用图标不显示：补齐名称匹配与包内图标兜底\n- Anisette 延迟只显示在顶部状态行：改为每台服务器右侧显示延迟与状态色\n- 互动壁纸背景不显示：粒子颜色归位，背景层正常渲染；只使用主屏幕部分\n- 互动壁纸同名重复：按包内容识别，重复导入不再出现两行\n\n更新：\n- 模块列表排版：名称单行显示，齿轮与开关不再拥挤；模块设置页分组卡片化，手动检查更新直达更新弹窗\n- 壁纸页：互动壁纸改小网格预览，点按切换、长按删除；「恢复默认壁纸」移到调暗开关下方\n- SideStore 内置中文语言包\n\n优化：\n- Anisette 服务器列表进页自动探测全部服务器，晚到的行也会补上延迟",
+      "downloadURL": "https://github.com/Jonny-Zhou/zContainer/releases/download/zc-ss/zContainer%2BSideStore.ipa",
+      "localizedDescription": "更新时间：2026-12-18 20:29\n\n修复：\n- 悬浮按钮在桌面与设置页拖动哆嗦、乱跑：改用与客体一致的绝对定位拖动，松手按速度吸附贴边；设置页跟随悬浮按钮开关\n- 打开、关闭 SideStore 或返回桌面时闪现系统桌面：转场遮罩与客体启动遮罩补齐\n- 桌面图标圆角外有方形深色底：图标源头遮罩，圆角外不再露底\n- SideStore 设置「显示」段隐藏后留空框：恢复更换应用图标，并补齐图标包，桌面图标跟随选择\n- 我的应用里部分应用图标不显示：补齐名称匹配与包内图标兜底\n- Anisette 延迟只显示在顶部状态行：改为每台服务器右侧显示延迟与状态色\n- 互动壁纸背景不显示：粒子颜色归位，背景层正常渲染；只使用主屏幕部分\n- 互动壁纸同名重复：按包内容识别，重复导入不再出现两行\n\n更新：\n- 模块列表排版：名称单行显示，齿轮与开关不再拥挤；模块设置页分组卡片化，手动检查更新直达更新弹窗\n- 壁纸页：互动壁纸改小网格预览，点按切换、长按删除；「恢复默认壁纸」移到调暗开关下方\n- SideStore 内置中文语言包\n\n优化：\n- Anisette 服务器列表进页自动探测全部服务器，晚到的行也会补上延迟",
+      "iconURL": "https://raw.githubusercontent.com/Jonny-Zhou/zContainer/zcontainer/Resources/Assets.xcassets/ZCAppIcon.appiconset/AppIcon1024.png",
+      "tintColor": "#CE55A2",
+      "category": "utilities",
+      "size": 27031950,
+      "screenshotURLs": [
+        "https://raw.githubusercontent.com/Jonny-Zhou/zContainer/main/screenshots/1.png"
+      ],
+      "versions": [
+        {
+          "version": "2.0.0.8",
+          "date": "2026-12-18T12:29:34Z",
+          "localizedDescription": "更新时间：2026-12-18 20:29\n\n修复：\n- 悬浮按钮在桌面与设置页拖动哆嗦、乱跑：改用与客体一致的绝对定位拖动，松手按速度吸附贴边；设置页跟随悬浮按钮开关\n- 打开、关闭 SideStore 或返回桌面时闪现系统桌面：转场遮罩与客体启动遮罩补齐\n- 桌面图标圆角外有方形深色底：图标源头遮罩，圆角外不再露底\n- SideStore 设置「显示」段隐藏后留空框：恢复更换应用图标，并补齐图标包，桌面图标跟随选择\n- 我的应用里部分应用图标不显示：补齐名称匹配与包内图标兜底\n- Anisette 延迟只显示在顶部状态行：改为每台服务器右侧显示延迟与状态色\n- 互动壁纸背景不显示：粒子颜色归位，背景层正常渲染；只使用主屏幕部分\n- 互动壁纸同名重复：按包内容识别，重复导入不再出现两行\n\n更新：\n- 模块列表排版：名称单行显示，齿轮与开关不再拥挤；模块设置页分组卡片化，手动检查更新直达更新弹窗\n- 壁纸页：互动壁纸改小网格预览，点按切换、长按删除；「恢复默认壁纸」移到调暗开关下方\n- SideStore 内置中文语言包\n\n优化：\n- Anisette 服务器列表进页自动探测全部服务器，晚到的行也会补上延迟",
+          "downloadURL": "https://github.com/Jonny-Zhou/zContainer/releases/download/zc-ss/zContainer%2BSideStore.ipa",
+          "size": 27031950,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "releaseChannels": [
+        {
+          "track": "stable",
+          "releases": [
+            {
+              "version": "2.0.0.8",
+              "date": "2026-12-18T12:29:34Z",
+              "localizedDescription": "更新时间：2026-12-18 20:29\n\n修复：\n- 悬浮按钮在桌面与设置页拖动哆嗦、乱跑：改用与客体一致的绝对定位拖动，松手按速度吸附贴边；设置页跟随悬浮按钮开关\n- 打开、关闭 SideStore 或返回桌面时闪现系统桌面：转场遮罩与客体启动遮罩补齐\n- 桌面图标圆角外有方形深色底：图标源头遮罩，圆角外不再露底\n- SideStore 设置「显示」段隐藏后留空框：恢复更换应用图标，并补齐图标包，桌面图标跟随选择\n- 我的应用里部分应用图标不显示：补齐名称匹配与包内图标兜底\n- Anisette 延迟只显示在顶部状态行：改为每台服务器右侧显示延迟与状态色\n- 互动壁纸背景不显示：粒子颜色归位，背景层正常渲染；只使用主屏幕部分\n- 互动壁纸同名重复：按包内容识别，重复导入不再出现两行\n\n更新：\n- 模块列表排版：名称单行显示，齿轮与开关不再拥挤；模块设置页分组卡片化，手动检查更新直达更新弹窗\n- 壁纸页：互动壁纸改小网格预览，点按切换、长按删除；「恢复默认壁纸」移到调暗开关下方\n- SideStore 内置中文语言包\n\n优化：\n- Anisette 服务器列表进页自动探测全部服务器，晚到的行也会补上延迟",
+              "downloadURL": "https://github.com/Jonny-Zhou/zContainer/releases/download/zc-ss/zContainer%2BSideStore.ipa",
+              "size": 27031950,
+              "minOSVersion": "17.0"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "news": []
+}
