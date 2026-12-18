@@ -1,0 +1,57 @@
+{
+  "name": "zContainer（Jonny）",
+  "identifier": "com.jonnylabs.zcontainer.source",
+  "website": "https://github.com/Jonny-Zhou/zContainer",
+  "subtitle": "zContainer 自用构建源",
+  "description": "Jonny 的 zContainer 构建源。zContainer 是基于 LiveContainer 的容器应用，带桌面式主屏、文件夹、多任务窗口等功能。",
+  "tintColor": "#CE55A2",
+  "iconURL": "https://raw.githubusercontent.com/Jonny-Zhou/zContainer/zcontainer/Resources/Assets.xcassets/ZCAppIcon.appiconset/AppIcon1024.png",
+  "headerURL": "https://raw.githubusercontent.com/Jonny-Zhou/zContainer/main/screenshots/header.png",
+  "apps": [
+    {
+      "beta": false,
+      "name": "zContainer（Jonny）",
+      "bundleIdentifier": "app.reiko.zcontainer",
+      "developerName": "Jonny",
+      "subtitle": "桌面式容器应用",
+      "version": "2.0.0.13",
+      "versionDate": "2026-12-18T19:13:30Z",
+      "versionDescription": "更新时间：2026-12-19 03:13\n\n修复：\n- SideStore 打开后闪退：后台下载事件不再误杀进程，SideStore 可正常打开续签\n- Anisette 延迟显示：状态改为统一宽度的胶囊样式，各行右边缘对齐\n\n优化：\n- 崩溃诊断：进程异常时日志记录更完整，便于定位问题",
+      "downloadURL": "https://github.com/Jonny-Zhou/zContainer/releases/download/zc/zContainer.ipa",
+      "localizedDescription": "更新时间：2026-12-19 03:13\n\n修复：\n- SideStore 打开后闪退：后台下载事件不再误杀进程，SideStore 可正常打开续签\n- Anisette 延迟显示：状态改为统一宽度的胶囊样式，各行右边缘对齐\n\n优化：\n- 崩溃诊断：进程异常时日志记录更完整，便于定位问题",
+      "iconURL": "https://raw.githubusercontent.com/Jonny-Zhou/zContainer/zcontainer/Resources/Assets.xcassets/ZCAppIcon.appiconset/AppIcon1024.png",
+      "tintColor": "#CE55A2",
+      "category": "utilities",
+      "size": 11332961,
+      "screenshotURLs": [
+        "https://raw.githubusercontent.com/Jonny-Zhou/zContainer/main/screenshots/1.png"
+      ],
+      "versions": [
+        {
+          "version": "2.0.0.13",
+          "date": "2026-12-18T19:13:30Z",
+          "localizedDescription": "更新时间：2026-12-19 03:13\n\n修复：\n- SideStore 打开后闪退：后台下载事件不再误杀进程，SideStore 可正常打开续签\n- Anisette 延迟显示：状态改为统一宽度的胶囊样式，各行右边缘对齐\n\n优化：\n- 崩溃诊断：进程异常时日志记录更完整，便于定位问题",
+          "downloadURL": "https://github.com/Jonny-Zhou/zContainer/releases/download/zc/zContainer.ipa",
+          "size": 11332961,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "releaseChannels": [
+        {
+          "track": "stable",
+          "releases": [
+            {
+              "version": "2.0.0.13",
+              "date": "2026-12-18T19:13:30Z",
+              "localizedDescription": "更新时间：2026-12-19 03:13\n\n修复：\n- SideStore 打开后闪退：后台下载事件不再误杀进程，SideStore 可正常打开续签\n- Anisette 延迟显示：状态改为统一宽度的胶囊样式，各行右边缘对齐\n\n优化：\n- 崩溃诊断：进程异常时日志记录更完整，便于定位问题",
+              "downloadURL": "https://github.com/Jonny-Zhou/zContainer/releases/download/zc/zContainer.ipa",
+              "size": 11332961,
+              "minOSVersion": "17.0"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "news": []
+}
