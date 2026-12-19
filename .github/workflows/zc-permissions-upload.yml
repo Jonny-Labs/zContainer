@@ -1,0 +1,27 @@
+name: ZC Permissions Upload
+
+on:
+  push:
+    branches:
+      - zc-permissions-assets
+    paths:
+      - 'assets/**'
+
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: Upload fixed apps.json to all ZC releases
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          gh release upload zc assets/zc/apps.json --clobber
+          gh release upload zc-2.0.0.19 assets/zc/apps.json --clobber
+          gh release upload zc-ss assets/zcss/apps.json --clobber
+          gh release upload zc-ss-2.0.0.19 assets/zcss/apps.json --clobber
+          gh release upload zc-2.0.0.18 assets/zc18/apps.json --clobber
+          gh release upload zc-ss-2.0.0.18 assets/zcss18/apps.json --clobber
